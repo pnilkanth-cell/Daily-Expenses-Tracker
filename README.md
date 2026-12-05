@@ -1,100 +1,41 @@
-# Daily Expenses Tracker for Hostel Students
+# Daily Expenses Tracker For Hostel Students
 
-A simple C-based expense tracking application designed to help hostel students manage their daily expenses, monitor budgets, keep track of dues, and review their spending.
-
-## About the Project
-
-Managing daily expenses while living in a hostel can be difficult. This project provides a simple, menu-driven solution that helps students organize and track their expenses using a C program.
-
-The project uses separate C source files to organize different functionalities and file handling for data storage.
+A simple, menu-driven console application written in pure C to help hostel students track daily expenses, manage their monthly budget, and monitor mess and room rent due dates.
 
 ## Features
-
-- **Expense Management:** Add and manage daily expense entries.
-- **Budget Management:** Manage and monitor budget-related information.
-- **Dues Management:** Keep track of pending dues.
-- **Expense Summary:** Review expense information through summaries.
-- **File Handling:** Store project data using text files.
-- **Modular Structure:** Separate source files for different functionalities.
-
-## Technologies Used
-
-- Programming Language: C
-- Concepts: Functions, Structures (if used), Modular Programming, File Handling
-- Compiler: GCC
-- Data Storage: Text File
+- **Expense Entry:** Record daily spending with amount, category, date, description, and payment method (UPI, Cash, Card).
+- **View & Search:** View all saved expenses in a table and search by category, description, or ID.
+- **Budget Manager:** Set a monthly budget, track remaining balance, and calculate how many days the budget will last.
+- **Spending Summary:** View category-wise totals, percentages, and highest/lowest spending categories.
+- **Dues & Rent Alerts:** Track mess and room rent due dates with alerts and daily savings targets.
+- **File Storage:** Automatically saves and loads all data using `expenses.txt`.
 
 ## Project Structure
-
-```text
-Daily-Expenses-Tracker/
-│
-├── main.c
-├── budget.c
-├── dues.c
-├── entry.c
-├── storage.c
-├── summary.c
-├── expense.h
-├── expenses.txt
-├── README.md
-└── .gitignore
-```
+- `main.c` – Main menu, navigation loop, and date helpers
+- `entry.c` – Expense entry, viewing, searching, and deleting records
+- `budget.c` – Monthly budget tracking and days-left calculation
+- `summary.c` – Category-wise spending summary report
+- `dues.c` – Mess and room rent due alerts
+- `storage.c` – File handling (`expenses.txt`)
+- `expense.h` – Shared structures, constants, and function declarations
 
 ## How to Run
-
-### 1. Clone the repository
-
+Compile all source files using GCC:
 ```bash
-git clone https://github.com/YOUR-USERNAME/Daily-Expenses-Tracker.git
+gcc main.c entry.c budget.c summary.c dues.c storage.c -o expense_tracker
 ```
 
-### 2. Navigate to the project directory
-
-```bash
-cd Daily-Expenses-Tracker
-```
-
-### 3. Compile the program
-
-```bash
-gcc main.c budget.c dues.c entry.c storage.c summary.c -o expense_tracker
-```
-
-### 4. Run the program
-
-On Windows:
-
-```bash
-.\expense_tracker.exe
-```
-
-On Linux:
-
+Run the application:
 ```bash
 ./expense_tracker
 ```
 
-**Note:** Make sure GCC is installed and configured on your system.
 
-## Data Storage
+## Team Members
+- **Vipul Vijay Patil** (306)
+- **Nilkanth Pundlik Patil** (311)
+- **Vighnesh Vijay Pawar** (317)
+- **Rohit Diwanaji Suryavanshi** (322)
 
-The application uses a text file (`expenses.txt`) for storing expense-related information.
-
-## Future Improvements
-
-- Add expense categories.
-- Generate monthly expense reports.
-- Improve the user interface.
-- Add more budget analysis features.
-
-## Author
-
-**Nilkanth Patil**
-
-- GitHub: [pnilkanth-cell](https://github.com/pnilkanth-cell)
-- LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/nilkanth-patil-91104b386/)
-
----
-
-*Developed as a student project to practice C programming and file handling.*
+**Guided By:** Prof. I. I. Tamboli  
+*Department of Computer Science & Engineering, TKIET, Warananagar (A.Y. 2026-27)*
