@@ -1,0 +1,56 @@
+BUDGET|6000.00
+DUE|Mess Rent|3500.00|5
+DUE|Room Rent|2000.00|10
+EXPENSE|1|120.00|Mess Extras|Egg curry extra plate|1|10|2026|UPI
+EXPENSE|2|60.00|Snacks|Samosa and tea|1|10|2026|Cash
+EXPENSE|3|299.00|Recharge|Mobile recharge 28 days|2|10|2026|UPI
+EXPENSE|4|150.00|Stationery|Notebooks and pens|3|10|2026|Cash
+EXPENSE|5|80.00|Travel|Bus to Kolhapur|4|10|2026|Cash
+EXPENSE|6|100.00|Laundry|Weekly laundry|5|10|2026|UPI
+EXPENSE|7|200.00|Mess Extras|Paneer dinner extra|6|10|2026|UPI
+EXPENSE|8|45.00|Snacks|Biscuits and juice|7|10|2026|Cash
+EXPENSE|9|80.00|Travel|Bus return from Kolhapur|8|10|2026|Cash
+EXPENSE|10|350.00|Medical|Fever medicines|9|10|2026|UPI
+EXPENSE|11|70.00|Snacks|Canteen vada pav|10|10|2026|Cash
+EXPENSE|13|180.00|Personal Care|Soap shampoo toothpaste|13|10|2026|UPI
+EXPENSE|14|150.00|Mess Extras|Chicken thali|14|10|2026|UPI
+EXPENSE|15|90.00|Stationery|Project printouts|15|10|2026|Cash
+EXPENSE|16|60.00|Snacks|Tea and bhajiya|16|10|2026|Cash
+EXPENSE|17|120.00|Travel|Auto to railway station|17|10|2026|Cash
+EXPENSE|18|100.00|Laundry|Weekly laundry|19|10|2026|UPI
+EXPENSE|19|250.00|Other|Group gift for friend|20|10|2026|UPI
+EXPENSE|20|110.00|Mess Extras|Sweet dish extra|21|10|2026|UPI
+EXPENSE|21|75.00|Snacks|Maggi and cold drink|22|10|2026|Cash
+EXPENSE|22|100.00|Laundry|Weekly laundry|26|10|2026|UPI
+EXPENSE|23|140.00|Personal Care|Haircut|27|10|2026|Cash
+EXPENSE|24|95.00|Snacks|Evening snacks|28|10|2026|UPI
+EXPENSE|25|500.00|Medical|Dentist visit|14|9|2026|UPI
+EXPENSE|26|299.00|Recharge|Mobile recharge 28 days|5|9|2026|UPI
+EXPENSE|27|200.00|Mess Extras|Festival special meal|20|9|2026|UPI
+EXPENSE|28|90.00|Mess Extras|Egg bhurji extra plate|1|11|2026|UPI
+EXPENSE|29|40.00|Snacks|Tea and biscuits|1|11|2026|Cash
+EXPENSE|30|80.00|Travel|Bus to Kolhapur|2|11|2026|Cash
+EXPENSE|31|160.00|Stationery|Practical file and pens|2|11|2026|Cash
+EXPENSE|32|100.00|Laundry|Weekly laundry|3|11|2026|UPI
+EXPENSE|33|200.00|Mess Extras|Paneer dinner extra|3|11|2026|UPI
+EXPENSE|34|55.00|Snacks|Samosa and tea|4|11|2026|Cash
+EXPENSE|35|299.00|Recharge|Mobile recharge 28 days|5|11|2026|UPI
+EXPENSE|36|80.00|Travel|Bus return from Kolhapur|6|11|2026|Cash
+EXPENSE|37|45.00|Snacks|Canteen vada pav|6|11|2026|Cash
+EXPENSE|38|130.00|Personal Care|Soap and toothpaste|7|11|2026|UPI
+EXPENSE|39|160.00|Mess Extras|Chicken thali|8|11|2026|UPI
+EXPENSE|40|100.00|Laundry|Weekly laundry|9|11|2026|UPI
+EXPENSE|41|75.00|Snacks|Maggi and cold drink|9|11|2026|Cash
+EXPENSE|42|60.00|Other|Photocopy of notes|10|11|2026|Cash
+EXPENSE|43|180.00|Medical|Cold and cough medicines|11|11|2026|UPI
+EXPENSE|44|110.00|Mess Extras|Sweet dish extra|12|11|2026|UPI
+EXPENSE|45|120.00|Travel|Auto to railway station|13|11|2026|Cash
+EXPENSE|46|60.00|Snacks|Tea and bhajiya|14|11|2026|Cash
+EXPENSE|47|140.00|Stationery|Project printouts|15|11|2026|Cash
+EXPENSE|48|100.00|Laundry|Weekly laundry|16|11|2026|UPI
+EXPENSE|49|140.00|Personal Care|Haircut|16|11|2026|Cash
+EXPENSE|50|220.00|Mess Extras|Biryani with friends|17|11|2026|UPI
+EXPENSE|51|90.00|Snacks|Evening snacks|18|11|2026|UPI
+EXPENSE|52|250.00|Other|Group gift for friend|18|11|2026|UPI
+EXPENSE|53|10.00|Other|jj|21|11|2026|UPI
+EXPENSE|54|20.00|Snacks|tea|21|11|2026|Cash
